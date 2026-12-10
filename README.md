@@ -1,5 +1,7 @@
 David Dossett's personal website, built with Astro and deployed as a static site.
 
+<!-- Copilot Agent merge smoke test. -->
+
 ## Development
 
 ```sh
